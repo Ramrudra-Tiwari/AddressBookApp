@@ -1,4 +1,3 @@
-
 package com.addressbook.addressbook.model;
 
 public class Contact {
@@ -83,5 +82,19 @@ public class Contact {
 		return "Contact [userId=" + userId + ", firstName=" + firstName + ", lastName=" + lastName + ", address="
 				+ address + ", city=" + city + ", state=" + state + ", zip=" + zip + ", phoneNumber=" + phoneNumber
 				+ ", email=" + email + "]";
+	}
+	
+	@Override
+	public boolean equals(Object obj) {
+		if(obj==this) {
+			return true;
+		}
+		
+		if(obj==null || obj.getClass()!=this.getClass()) {
+			return false;
+		}
+		
+		Contact other = (Contact)obj;
+		return firstName.equalsIgnoreCase(other.firstName) && lastName.equalsIgnoreCase(other.lastName);
 	}
 }
