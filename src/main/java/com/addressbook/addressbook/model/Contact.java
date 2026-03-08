@@ -1,3 +1,4 @@
+
 package com.addressbook.addressbook.model;
 
 public class Contact {
