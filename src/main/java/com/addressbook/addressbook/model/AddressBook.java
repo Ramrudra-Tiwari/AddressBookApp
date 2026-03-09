@@ -143,7 +143,7 @@ public class AddressBook {
                 contact.setEmail(sc.nextLine());
                 break;
         }
-
+        ContactDAO.UpdateDetailInDatabase(firstName, contact);
         System.out.println("Contact Updated.");
     }
 
