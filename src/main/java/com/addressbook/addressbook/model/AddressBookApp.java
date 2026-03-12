@@ -1,16 +1,6 @@
-package com.addressbook.addressbook.main;
-import java.io.BufferedReader;
-import java.io.FileInputStream;
-import java.io.IOException;
-import java.io.InputStreamReader;
-import java.util.*;
-
-
+package com.addressbook.addressbook.model;
 
 import java.util.Scanner;
-
-import com.addressbook.addressbook.model.AddressBook;
-import com.addressbook.addressbook.model.AddressBookSystem;
 
 /* Main Application */
 
@@ -25,7 +15,7 @@ public class AddressBookApp {
 
             System.out.println("\nMAIN MENU");
             System.out.println("1 Add Address Book");
-            System.out.println("2  Address Book");
+            System.out.println("2 Open Address Book");
             System.out.println("3 Search Person");
             System.out.println("4 Count Contacts");
             System.out.println("5 Exit");
@@ -201,22 +191,22 @@ public class AddressBookApp {
                 	}
                 	break;
                 case 7:
-                	book.writeContactToFile("dataFiles/contacts.txt");
+                	book.writeContactToFile("contacts.txt");
                 	break;
                 case 8:
-                	book.readContactFile("dataFiles/contacts.txt");
+                	book.readContactFile("contacts.txt");
                 	break;
                 case 9:
-                	book.writeContactsToCSVFile("dataFiles/contacts.csv");
+                	book.writeContactsToCSVFile("contacts.csv");
                 	break;
                 case 10:
-                	book.readContactsToCSVFile("dataFiles/contacts.csv");
+                	book.readContactsToCSVFile("contacts.csv");
                 	break;
                 case 11:
-                	book.writeContactsToJSONFile("dataFiles/contacts.json");
+                	book.writeContactsToJSONFile("contacts.json");
                     break;
                 case 12:
-                	book.readContactsFromJSONFile("dataFiles/contacts.json");
+                	book.readContactsFromJSONFile("contacts.json");
                     break;
                 case 13:
                     return;

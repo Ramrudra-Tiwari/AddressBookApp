@@ -1,3 +1,4 @@
+
 package com.addressbook.addressbook.model;
 
 
@@ -13,8 +14,6 @@ import java.util.Comparator;
 import java.util.List;
 import java.util.Scanner;
 import com.opencsv.CSVWriter;
-import com.addressbook.addressbook.database.ContactDAO;
-import com.addressbook.addressbook.database.DBConnection;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.reflect.TypeToken;
@@ -66,7 +65,7 @@ public class AddressBook {
         Contact contact = new Contact(firstName, lastName, address, city, state, zip, phone, email);
 
         contacts.add(contact);
-        ContactDAO.add(contact, address);
+
         System.out.println("Contact Added Successfully.");
     }
 
@@ -143,7 +142,7 @@ public class AddressBook {
                 contact.setEmail(sc.nextLine());
                 break;
         }
-        ContactDAO.UpdateDetailInDatabase(firstName, contact);
+
         System.out.println("Contact Updated.");
     }
 
