@@ -1,8 +1,6 @@
 
 package com.addressbook.addressbook.model;
 
-
-
 import java.io.*;
 import java.io.BufferedWriter;
 import java.io.FileReader;
